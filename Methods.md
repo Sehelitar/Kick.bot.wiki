@@ -137,7 +137,7 @@ Create and start a new poll.
 | Argument | Type | Required | Value |
 | :------- | :--- | :------- | :---- |
 | pollTitle | string | Yes | Title of the poll. |
-| pollChoices | string | Yes | Poll choices. Options must be separated with a pipe ``|`` character. Ex: ``Yes|No|Maybe|I don't know`` |
+| pollChoices | string | Yes | Poll choices. Options must be separated with a pipe ``\|`` character. Ex: ``Yes\|No\|Maybe\|I don't know`` |
 | pollDuration | int | Yes | Poll duration. Period when viewers can vote. |
 | pollDisplayDuration | int | No | Results display duration. Period when votes are closed and results are displayed. |
 
