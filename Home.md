@@ -2,7 +2,7 @@
 
 # Welcome to the Kick.bot's documentation !
 
-This integration for Streamer.bot is very "raw" for the moment but covers all the basics.
+This integration for Streamer.bot covers all the basics, and more!
 You will get :
 
 * Custom events triggers for most streaming events : new followers, subs, resubs, gifts, raids, messages, etc...
@@ -15,11 +15,12 @@ Just take a look to the triggers in ``Custom`` => ``Kick`` and see by yourself :
 
 [Sehelitar.tv](https://sehelitar.tv/)
 
+[![Github](img/github.jpg)](https://github.com/sehelitar)
 [![Kick](img/kick.jpg)](https://kick.com/sehelitar)
 [![Twitch](img/twitch.jpg)](https://twitch.tv/sehelitar)
 [![X](img/x.jpg)](https://twitter.com/sehelitar)
 [![Youtube](img/yt.jpg)](https://youtube.com/@sehelitar)
 
-### -- WARNING --
+## Note
 
 Compatible only with Streamer.bot **> 0.2.0**
