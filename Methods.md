@@ -1,6 +1,4 @@
-# Callable C# Methods
-
-## How to set an argument with Streamer.bot
+# How to set an argument with Streamer.bot
 
 Each C# Method have a set of arguments you can define.
 For each argument, you have to add a ``Set Argument`` sub-action BEFORE the ``Call C# Method`` sub-action.
@@ -11,97 +9,9 @@ Example:
 
 ![Sub-actions order](img/sa_stack.png)
 
-## Methods list
+# C# Methods list
 
-### SendMessage
-
-Send a message in chat.
-
-| Argument | Type | Required | Value  |
-| :------- | :--- | :------- | :----- |
-| message  | string | Yes | The message you want to send. |
-
-### SendReply
-
-Reply to someone else's message.
-
-| Argument | Type | Required | Value  |
-| :------- | :--- | :------- | :----- |
-| reply | string | Yes | The message you want to send. |
-| message | string | Yes | Content of the message you are replying to. |
-| msgId | string | Yes | Id of the message you are replying to. |
-| user | long | Yes | Username of the user you are replying to. |
-| userId | string | Yes | Id of the user you are replying to. |
-
-> **Note** : If you reply to a message in an action that was called by a message/command trigger, all these arguments but
-your reply will already be set.
-
-### GetUserInfos
-
-This method works in a similar way than the "Get User Info for Target" sub-action for Twitch.
-
-| Argument | Type | Required | Value |
-| :------- | :--- | :------- | :---- |
-| userName | string | Yes | The user you want to get infos from. It is the same userName you will receive from events. |
-
-**Returned arguments**
-
-You can find a list of returned arguments here :
-
-https://wiki.streamer.bot/en/Sub-Actions/Twitch/Get-User-Info-for-Target
-
-
-### GetBroadcasterInfos
-
-This method is similar to GetUserInfos, but to fetch infos from the channel owner. No arguments are required.
-
-### AddVip
-
-Add a VIP to your channel.
-
-| Argument | Type | Required | Value |
-| :------- | :--- | :------- | :---- |
-| user     | string | Yes | User to give VIP status to. |
-
-### RemoveVip
-
-Remove a VIP from your channel.
-
-| Argument | Type | Required | Value |
-| :------- | :--- | :------- | :---- |
-| user     | string | Yes | User to take VIP status from. |
-
-### AddOG
-
-Add an OG to your channel.
-
-| Argument | Type | Required | Value |
-| :------- | :--- | :------- | :---- |
-| user     | string | Yes | User to give OG status to. |
-
-### RemoveOG
-
-Remove an OG from your channel.
-
-| Argument | Type | Required | Value |
-| :------- | :--- | :------- | :---- |
-| user     | string | Yes | User to take OG status from. |
-
-### AddModerator
-
-Add a moderator to your channel.
-
-| Argument | Type | Required | Value |
-| :------- | :--- | :------- | :---- |
-| user     | string | Yes | User to give moderator status to. |
-
-### RemoveModerator
-
-Remove a moderator from your channel.
-
-| Argument | Type | Required | Value |
-| :------- | :--- | :------- | :---- |
-| user     | string | Yes | User to take moderator status from. |
+## Chat Management
 
 ### BanUser
 
@@ -130,6 +40,108 @@ Unban/untimeout a user.
 | :------- | :--- | :------- | :---- |
 | user     | string | Yes | User to unban/untimeout. |
 
+## Chat Methods
+
+### SendMessage
+
+Send a message in chat.
+
+| Argument | Type | Required | Value  |
+| :------- | :--- | :------- | :----- |
+| message  | string | Yes | The message you want to send. |
+
+### SendReply
+
+Reply to someone else's message.
+
+| Argument | Type | Required | Value  |
+| :------- | :--- | :------- | :----- |
+| reply | string | Yes | The message you want to send. |
+| message | string | Yes | Content of the message you are replying to. |
+| msgId | string | Yes | Id of the message you are replying to. |
+| user | long | Yes | Username of the user you are replying to. |
+| userId | string | Yes | Id of the user you are replying to. |
+
+> **Note** : If you reply to a message in an action that was called by a message/command trigger, all these arguments but
+your reply will already be set.
+
+### ClearChat
+
+Clear chat and remove all messages.
+No arguments are required.
+
+## Channel Management
+
+### AddModerator
+
+Add a moderator to your channel.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| user     | string | Yes | User to give moderator status to. |
+
+### RemoveModerator
+
+Remove a moderator from your channel.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| user     | string | Yes | User to take moderator status from. |
+
+### AddOG
+
+Add an OG to your channel.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| user     | string | Yes | User to give OG status to. |
+
+### RemoveOG
+
+Remove an OG from your channel.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| user     | string | Yes | User to take OG status from. |
+
+### AddVip
+
+Add a VIP to your channel.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| user     | string | Yes | User to give VIP status to. |
+
+### RemoveVip
+
+Remove a VIP from your channel.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| user     | string | Yes | User to take VIP status from. |
+
+## Fetch infos
+
+### GetUserInfos
+
+This method works in a similar way than the "Get User Info for Target" sub-action for Twitch.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| userName | string | Yes | The user you want to get infos from. It is the same userName you will receive from events. |
+
+**Returned arguments**
+
+You can find a list of returned arguments here :
+
+https://wiki.streamer.bot/en/Sub-Actions/Twitch/Get-User-Info-for-Target
+
+### GetBroadcasterInfos
+
+This method is similar to GetUserInfos, but to fetch infos from the channel owner. No arguments are required.
+
+## Polls
+
 ### StartPoll
 
 Create and start a new poll.
@@ -141,18 +153,7 @@ Create and start a new poll.
 | pollDuration | int | Yes | Poll duration. Period when viewers can vote. |
 | pollDisplayDuration | int | No | Results display duration. Period when votes are closed and results are displayed. |
 
-### ClearChat
-
-Clear chat and remove all messages.
-No arguments are required.
-
-### ChangeTitle
-
-Change stream title. Only works when live.
-
-| Argument | Type | Required | Value |
-| :------- | :--- | :------- | :---- |
-| title | string | Yes | Stream title. |
+## Stream Management
 
 ### ChangeCategory
 
@@ -161,3 +162,11 @@ Change stream category. Only works when live.
 | Argument | Type | Required | Value |
 | :------- | :--- | :------- | :---- |
 | category | string | Yes | Stream category. Will try to match the closest category in internal Kick's database. |
+
+### ChangeTitle
+
+Change stream title. Only works when live.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| title | string | Yes | Stream title. |
