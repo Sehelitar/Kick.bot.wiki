@@ -212,6 +212,10 @@ A poll just ended.
 
 ### Poll Cancelled
 
+A poll was canceled.
+
+There is no particular argument set for this trigger.
+
 ## Stream
 
 ### Stream Started
