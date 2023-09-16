@@ -178,5 +178,5 @@ Save a moment of your stream by making a clip. Only works when live.
 | Argument | Type | Required | Value |
 | :------- | :--- | :------- | :---- |
 | title | string | No | Clip title. By default, will be set to the current date and time. |
-| duration | int | No | Clip duration. Maximum value: 90. Default: 30. |
+| duration | int | No | Clip duration in seconds. Maximum value: 90. Default: 30. |
 | skip | int | No | Skip the last X seconds. Maximum value: 89. Default: 0, meaning clip will end at the moment the method was called. |

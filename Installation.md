@@ -1,6 +1,6 @@
 # Installation
 
-To install this extension, [download the latest release available](https://github.com/Sehelitar/Kick.bot/releases/latest)
+To install this extension, [download the latest available release](https://github.com/Sehelitar/Kick.bot/releases/latest)
 and copy all files into the ``dlls`` folder of your Streamer.bot installation.
 Then, import ``actions.txt`` into Streamer.bot using the Import button in the top toolbar of the app.
 
