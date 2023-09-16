@@ -1,15 +1,35 @@
 # Installation
 
-To install this extension, download the latest release available and copy all files into ``dlls`` folder of your
-Streamer.bot installation.
+To install this extension, [download the latest release available](https://github.com/Sehelitar/Kick.bot/releases/latest)
+and copy all files into the ``dlls`` folder of your Streamer.bot installation.
 Then, import ``actions.txt`` into Streamer.bot using the Import button in the top toolbar of the app.
 
-If the installation is successful, a browser window will open. If not, check if the code in the imported action
-can compile successfuly and have no missing references. All required references are in the ``dlls`` folder of SB,
-no other download is necessary.
+![Import button](img/import_btn.png)
 
-You just have to authenticate yourself on Kick, the browser window will close by itself once it's done.
-A Windows notification will appear to confirm your authentication is successful.
+Now, go to the freshly installed action ``KickBot`` and edit the code sub-action.
+
+![Edit sub-action](img/edit_subaction.png)
+
+A new window will open. At the bottom, click on the ``References`` tab, do a right-click in the white box and click ``Add reference from file...`` and add both DLL.
+
+![Add references](img/add_references.png)
+
+![Refs added](img/references_added.png)
+
+Then click on ``Compile`` and check in the ``Compiling Log`` tab that everything work as expected.
+
+![Compile](img/compilation_res.png)
+
+Click on ``OK`` to close this window. At this point, a Kick Login window should appear.
+You just have to authenticate yourself on Kick, the window will close by itself once it's done.
+
+A Windows notification will appear to confirm your authentication is successful. If you don't see the notification, check if they are not muted because of Windows' "Do Not Disturb" mode.
+
+# Upgrades
+
+Most upgrades are easy and require a simple DLL swap. Shutdown Streamer.bot and replace both DLL in the ``dlls`` folder with the new ones, then restart it.
+
+Some upgrades might require to re-import an updated action that will replace the current one. You will have to follow the installation process again and add the missing references to make it work.
 
 # Usage
 
@@ -24,3 +44,4 @@ And for the following C# methods, some arguments are required to be set before c
 
 ![Add C# Method](img/add_method.png)
 ![Methods list](img/methods_list.png)
+
