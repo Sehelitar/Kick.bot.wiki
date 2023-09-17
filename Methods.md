@@ -124,11 +124,18 @@ Remove a VIP from your channel.
 
 ### GetUserInfos
 
-This method works in a similar way than the "Get User Info for Target" sub-action for Twitch.
+This method works in a similar way than the "Get User Info for Target" sub-action for Twitch.<br/>
+**Only one of the following arguments is required !**<br/>
+Order of arguments define their priority.
+
+For example, if targetUserName and userName are both set, targetUserName will be used to fetch user's infos.
 
 | Argument | Type | Required | Value |
 | :------- | :--- | :------- | :---- |
-| userName | string | Yes | The user you want to get infos from. It is the same userName you will receive from events. |
+| targetUserName | string | No | The user slug you want to get infos from. Set this one to manually specify for which user the information will be retrieved. |
+| targetUser | string | No | The user display name you want to get infos from. Set this one to manually specify for which user the information will be retrieved.  |
+| userName | string | No | The user slug you want to get infos from. Usually, triggers will set this one. |
+| user | string | No | The user display name you want to get infos from. Usually, triggers will set this one too. |
 
 **Returned arguments**
 
