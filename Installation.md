@@ -25,6 +25,17 @@ You just have to authenticate yourself on Kick, the window will close by itself 
 
 A Windows notification will appear to confirm your authentication is successful. If you don't see the notification, check if they are not muted because of Windows' "Do Not Disturb" mode.
 
+# Dedicated Bot Account
+
+If you want to use a dedicated bot account with this extension, you will have to :
+
+- Authenticate with your bot account on Kick
+- Modify the C# code in the ``KickBot`` action to manually change your channel slug name. The slug name is what is shown in the browser URL when people join your channel. Ex: https://kick.com/your-channel-here
+
+**Note** : You will have to do this everytime you update/re-import the ``KickBot`` action.
+
+![Methods list](img/bot_account.png)
+
 # Upgrades
 
 Most upgrades are easy and require a simple DLL swap. Shutdown Streamer.bot and replace both DLL in the ``dlls`` folder with the new ones, then restart it.
@@ -37,21 +48,11 @@ Just add Kick triggers to your actions and see for yourself !
 
 ![Add a trigger](img/triggers.png)
 
-All triggers mimic Twitch events (as far as I could), so Twitch documentation for the corresponding triggers applies.
-(see https://wiki.streamer.bot/en/Platforms/Twitch/Events)
+All Kick triggers mimic Twitch triggers (as far as I could). Documentation for these can be found here: https://github.com/Sehelitar/Kick.bot/wiki/Triggers
 
-And for the following C# methods, some arguments are required to be set before calling any of them. Here is how you call them :
+To call any C# method, just add a ``Execute C# Method`` sub-action like this:
 
 ![Add C# Method](img/add_method.png)
 ![Methods list](img/methods_list.png)
 
-# Bot Account
-
-If you want to use a dedicated bot account to use with this extension, you will have to :
-
-- Authenticate with your bot account on Kick
-- Modify the C# code in the ``KickBot`` action to manually change your channel slug name. The slug name is what is shown in the browser URL when people join your channel. Ex: https://kick.com/your-channel-here
-
-**Note** : You will have to do this everytime you update/re-import the ``KickBot`` action.
-
-![Methods list](img/bot_account.png)
+C# methods documentation is available here: https://github.com/Sehelitar/Kick.bot/wiki/Methods
