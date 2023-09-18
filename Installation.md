@@ -45,3 +45,13 @@ And for the following C# methods, some arguments are required to be set before c
 ![Add C# Method](img/add_method.png)
 ![Methods list](img/methods_list.png)
 
+# Bot Account
+
+If you want to use a dedicated bot account to use with this extension, you will have to :
+
+- Authenticate with your bot account on Kick
+- Modify the C# code in the ``KickBot`` action to manually change your channel slug name. The slug name is what is shown in the browser URL when people join your channel. Ex: https://kick.com/your-channel-here
+
+**Note** : You will have to do this everytime you update/re-import the ``KickBot`` action.
+
+![Methods list](img/bot_account.png)
