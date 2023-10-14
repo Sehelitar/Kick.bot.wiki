@@ -120,7 +120,7 @@ If ``duration`` is not set, followers only mode will be disabled.
 
 | Argument | Type | Required | Value  |
 | :------- | :--- | :------- | :----- |
-| duration | int | No | Set this to enable followers only mode and for how long a user must be following your channel to be able to talk in chat. |
+| duration | int | No | Set this to enable followers only mode and for how long (in minutes) a user must be following your channel to be able to talk in chat. Maximum value : 600 minutes (10 hours). |
 
 This method will set a few argumuments back :
 
@@ -142,7 +142,7 @@ If ``interval`` is not set, slow mode will be disabled.
 
 | Argument | Type | Required | Value  |
 | :------- | :--- | :------- | :----- |
-| interval | int | No |  Set this to enable slow mode and define the delay before being able to send another one. |
+| interval | int | No |  Set this to enable slow mode and define the delay (in seconds) before being able to send another one. Maximum value : 300 seconds (5 minutes). |
 
 This method will set a few argumuments back :
 
