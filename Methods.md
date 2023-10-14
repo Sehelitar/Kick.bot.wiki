@@ -70,6 +70,115 @@ your reply will already be set.
 Clear chat and remove all messages.
 No arguments are required.
 
+### ChatBotProtection
+
+Enable chat bot protection.
+
+| Argument | Type | Required | Value  |
+| :------- | :--- | :------- | :----- |
+| enable | bool | Yes | Enable or disable bot protection. |
+
+This method will set a few argumuments back :
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| chatEmotesOnly | bool | Is chat emotes only mode enabled. |
+| chatFollowersOnly | bool | Is chat followers only mode enabled. |
+| chatFollowersSince | long | Follow duration required to be able to talk in chat. |
+| chatSlowMode | bool | Is chat slow mode enabled. |
+| chatSlowModeInterval | long | Interval users have to wait before being able to send another one. |
+| chatSubsOnly | bool | Is chat subs only mode enabled. |
+| chatBotProtection | bool | Is chat bot protection enabled. |
+| chatBotProtectionRemaining | long | For how long the bot protection will remain active. |
+
+### ChatEmotesOnly
+
+Enable/disable/toggle chat emotes only mode.
+If ``enable`` is not set, it will toggle the current state.
+
+| Argument | Type | Required | Value  |
+| :------- | :--- | :------- | :----- |
+| enable | bool | No | Enable or disable emotes only. |
+
+This method will set a few argumuments back :
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| chatEmotesOnly | bool | Is chat emotes only mode enabled. |
+| chatFollowersOnly | bool | Is chat followers only mode enabled. |
+| chatFollowersSince | long | Follow duration required to be able to talk in chat. |
+| chatSlowMode | bool | Is chat slow mode enabled. |
+| chatSlowModeInterval | long | Interval users have to wait before being able to send another one. |
+| chatSubsOnly | bool | Is chat subs only mode enabled. |
+| chatBotProtection | bool | Is chat bot protection enabled. |
+| chatBotProtectionRemaining | long | For how long the bot protection will remain active. |
+
+### ChatFollowersOnly
+
+Enable/disable/toggle chat followers only mode.
+If ``duration`` is not set, followers only mode will be disabled.
+
+| Argument | Type | Required | Value  |
+| :------- | :--- | :------- | :----- |
+| duration | int | No | Set this to enable followers only mode and for how long a user must be following your channel to be able to talk in chat. |
+
+This method will set a few argumuments back :
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| chatEmotesOnly | bool | Is chat emotes only mode enabled. |
+| chatFollowersOnly | bool | Is chat followers only mode enabled. |
+| chatFollowersSince | long | Follow duration required to be able to talk in chat. |
+| chatSlowMode | bool | Is chat slow mode enabled. |
+| chatSlowModeInterval | long | Interval users have to wait before being able to send another one. |
+| chatSubsOnly | bool | Is chat subs only mode enabled. |
+| chatBotProtection | bool | Is chat bot protection enabled. |
+| chatBotProtectionRemaining | long | For how long the bot protection will remain active. |
+
+### ChatSlowMode
+
+Enable/disable/toggle chat slow mode.
+If ``interval`` is not set, slow mode will be disabled.
+
+| Argument | Type | Required | Value  |
+| :------- | :--- | :------- | :----- |
+| interval | int | No |  Set this to enable slow mode and define the delay before being able to send another one. |
+
+This method will set a few argumuments back :
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| chatEmotesOnly | bool | Is chat emotes only mode enabled. |
+| chatFollowersOnly | bool | Is chat followers only mode enabled. |
+| chatFollowersSince | long | Follow duration required to be able to talk in chat. |
+| chatSlowMode | bool | Is chat slow mode enabled. |
+| chatSlowModeInterval | long | Interval users have to wait before being able to send another one. |
+| chatSubsOnly | bool | Is chat subs only mode enabled. |
+| chatBotProtection | bool | Is chat bot protection enabled. |
+| chatBotProtectionRemaining | long | For how long the bot protection will remain active. |
+
+### ChatSubsOnly
+
+Enable/disable/toggle chat subs only mode.
+If ``enable`` is not set, it will toggle the current state.
+
+| Argument | Type | Required | Value  |
+| :------- | :--- | :------- | :----- |
+| enable | bool | No | Enable or disable subs only. |
+
+This method will set a few argumuments back :
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| chatEmotesOnly | bool | Is chat emotes only mode enabled. |
+| chatFollowersOnly | bool | Is chat followers only mode enabled. |
+| chatFollowersSince | long | Follow duration required to be able to talk in chat. |
+| chatSlowMode | bool | Is chat slow mode enabled. |
+| chatSlowModeInterval | long | Interval users have to wait before being able to send another one. |
+| chatSubsOnly | bool | Is chat subs only mode enabled. |
+| chatBotProtection | bool | Is chat bot protection enabled. |
+| chatBotProtectionRemaining | long | For how long the bot protection will remain active. |
+
 ## Channel Management
 
 ### AddModerator
@@ -187,3 +296,12 @@ Save a moment of your stream by making a clip. Only works when live.
 | title | string | No | Clip title. By default, will be set to the current date and time. |
 | duration | int | No | Clip duration in seconds. Maximum value: 90. Default: 30. |
 | skip | int | No | Skip the last X seconds. Maximum value: 89. Default: 0, meaning clip will end at the moment the method was called. |
+
+This method will set a few argumuments back :
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| createClipSuccess | bool | Indicated wether clip creation have been successful or not. |
+| createClipId | string | Clip unique ID. |
+| createClipCreatedAt | DateTime | Clip creation date. |
+| createClipUrl | string | Clip public URL. |
