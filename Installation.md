@@ -56,3 +56,34 @@ To call any C# method, just add a ``Execute C# Method`` sub-action like this:
 ![Methods list](img/methods_list.png)
 
 C# methods documentation is available here: https://github.com/Sehelitar/Kick.bot/wiki/Methods
+
+# Create/Use Commands
+
+The first thing to do, if you don't have any command yet, is to create one.
+Go to the ``Commands`` tab and add a new command.
+
+> Note : If you already have commands set for Twitch or any other platform, you **DO NOT** need to duplicate them, they will automatically show up in the triggers list.
+
+> Note #2 : ``User Permissions`` will NOT work with Kick since this require a deeper intergration with Streamer.bot to make it work properly. Use ``Group Permissions`` instead, with the 3 primary groups only (custom ones won't work either).
+
+Let's create our first command :
+
+![Create a new command](img/create_command.png)
+
+Click ``Ok`` to save it. **You also need to click on the ``Save`` button in the top bar.**
+
+![Save Button](img/save_btn.png)
+
+> Note: If you don't click on the ``Save`` button, the command you just created won't show up in the triggers list.
+
+Now, your command trigger should be available in the triggers list.
+
+![Command trigger](img/command_trigger.png)
+
+That's it! Now just configure your action to do whatever you need, then try it out!
+
+![Command trigger added](img/command_trigger_aded.png)
+
+# Logs
+
+If you ever have any problem with this extension, logs files might be very useful. You will find them in the ``logs`` folder of your bot's installation. All Kick's logs entries will have a ``[Kick]`` prefix in front of them to make them easy to spot.
