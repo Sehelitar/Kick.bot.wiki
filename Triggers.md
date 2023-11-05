@@ -53,7 +53,7 @@ A chatter sent a message in your chatroom.
 | bits | int | Yes | This feature is currently unsupported on Kick, so this will always be ``0``. |
 | isAction | bool | Yes | This feature is currently unsupported on Kick, so this will always be ``false``. |
 | isReply | bool | Yes | Indicates whether this message is a reply or not. |
-| firstMessage | bool | Yes | This feature is currently unsupported on Kick, so this will always be ``false``. A workaround might come soon. |
+| firstMessage | bool | Yes | Indicates if this is the first message this user posted in your chat. |
 | isCommand | bool | Yes | Indicates whether this message is a command (matching an existing command) or not. |
 
 ## Commands
