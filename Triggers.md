@@ -33,9 +33,9 @@ A chatter sent a message in your chatroom.
 
 | Argument | Type | Always set | Value |
 | :------- | :--- | :--------- | :---- |
-| user | string | Yes | Display name of the new follower. |
-| userName | string | Yes | User slug of the new follower. |
-| userId | string | Yes | User ID of the new follower. |
+| user | string | Yes | Display name of the user that called this command. |
+| userName | string | Yes | User slug of the user that called this command. |
+| userId | string | Yes | User ID of the user that called this command. |
 | userType | string | Yes | Always set to ``kick``. |
 | isSubscribed | bool | Yes | Indicates whether the user is currently subscribed to the channel. |
 | isModerator | bool | Yes | Indicates whether the user is a moderator of the channel. |
@@ -74,9 +74,9 @@ A command was triggered from chat.
 | input# | string | Yes | Argument n°# passed to the command. |
 | inputEscaped# | string | Yes | Argument n°# passed to the command. |
 | inputUrlEncoded# | string | Yes | Argument n°# passed to the command. |
-| user | string | Yes | Display name of the new follower. |
-| userName | string | Yes | User slug of the new follower. |
-| userId | string | Yes | User ID of the new follower. |
+| user | string | Yes | Display name of the user that called this command. |
+| userName | string | Yes | User slug of the user that called this command. |
+| userId | string | Yes | User ID of the user that called this command. |
 | userType | string | Yes | Always set to ``kick``. |
 | isSubscribed | bool | Yes | Indicates whether the user is currently subscribed to the channel. |
 | isModerator | bool | Yes | Indicates whether the user is a moderator of the channel. |
