@@ -34,6 +34,8 @@ If you want to use a dedicated bot account with this extension, you will have to
 
 **Note** : You will have to do this everytime you update/re-import the ``KickBot`` action.
 
+**Note 2** : If you need to disconnect your own account to connect a bot account, stop the bot, delete the ``Streamer.bot.exe.WebView2`` folder and restart it. The login window will open again.
+
 ![Methods list](img/bot_account.png)
 
 # Upgrades

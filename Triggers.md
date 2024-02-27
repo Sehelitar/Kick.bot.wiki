@@ -54,6 +54,7 @@ A chatter sent a message in your chatroom.
 | isAction | bool | Yes | This feature is currently unsupported on Kick, so this will always be ``false``. |
 | isReply | bool | Yes | Indicates whether this message is a reply or not. |
 | firstMessage | bool | Yes | Indicates if this is the first message this user posted in your chat. |
+| pinnableMessage | string | Yes | Serialized message to use when calling the ``PinMessage`` method. |
 | isCommand | bool | Yes | Indicates whether this message is a command (matching an existing command) or not. |
 
 ## Commands

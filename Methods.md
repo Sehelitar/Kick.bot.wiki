@@ -179,6 +179,19 @@ This method will set a few argumuments back :
 | chatBotProtection | bool | Is chat bot protection enabled. |
 | chatBotProtectionRemaining | long | For how long the bot protection will remain active. |
 
+### PinMessage
+
+Pin a message for a defined duration.
+
+| Argument | Type | Required | Value  |
+| :------- | :--- | :------- | :----- |
+| pinDuration | int | No | Pin this message for the specified duration (in seconds). Default value : 120 |
+| pinnableMessage | string | Yes | Serialized message to pin. This argument is automatically set when called from a ``Chat Message`` trigger. |
+
+### UnpinMessage
+
+Unpin any pinned message.
+
 ## Channel Management
 
 ### AddModerator
