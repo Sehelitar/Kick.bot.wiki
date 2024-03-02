@@ -57,6 +57,36 @@ A chatter sent a message in your chatroom.
 | pinnableMessage | string | Yes | Serialized message to use when calling the ``PinMessage`` method. |
 | isCommand | bool | Yes | Indicates whether this message is a command (matching an existing command) or not. |
 
+### Pinned Message
+
+A message is now pinned in chat.
+
+| Argument | Type | Always set | Value |
+| :------- | :--- | :--------- | :---- |
+| user | string | Yes | Display name of the user that wrote the pinned message.. |
+| userName | string | Yes | User slug of the user that wrote the pinned message.. |
+| userId | string | Yes | User ID of the user that wrote the pinned message.. |
+| userType | string | Yes | Always set to ``kick``. |
+| isSubscribed | bool | Yes | Indicates whether the user is currently subscribed to the channel. |
+| isModerator | bool | Yes | Indicates whether the user is a moderator of the channel. |
+| isVip | bool | Yes | Indicates whether the user is a VIP of the channel. |
+| msgId | string | Yes | Message ID. |
+| chatroomId | long | Yes | Chatroom ID. |
+| role | int | Yes | 0 = Viewer, 1 = VIP, 2 = Mods, 3 = Broadcaster. |
+| color | string | Yes | Hexadecimal color code. |
+| message | string | Yes | Message content. |
+| emoteCount | int | Yes | Number of emotes in the message. |
+| emotes | string | Yes | Comma separated list of message's emotes. |
+| messageStripped | string | Yes | Original message without any emotes. |
+| messageCheermotesStripped | string | Yes | Original message without any emotes. Cheermotes doesn't exist on Kick yet. |
+| isHighlight | bool | Yes | This feature is currently unsupported on Kick, so this will always be ``false``. |
+| bits | int | Yes | This feature is currently unsupported on Kick, so this will always be ``0``. |
+| isReply | bool | Yes | Indicates whether this message is a reply or not. |
+
+### Unpinned Message
+
+A pinned message has been unpinned. There are no argument set with this trigger.
+
 ## Commands
 
 ### Chat Command (Any)
