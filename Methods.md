@@ -293,11 +293,42 @@ For example, if targetUserName and userName are both set, targetUserName will be
 
 You can find a list of returned arguments here :
 
-https://wiki.streamer.bot/en/Sub-Actions/Twitch/Get-User-Info-for-Target
+https://docs.streamer.bot/api/sub-actions/twitch/user/get-user-info-for-target
 
 ### GetBroadcasterInfos
 
 This method is similar to GetUserInfos, but to fetch infos from the channel owner. No arguments are required.
+
+### GetFollowAgeInfo
+
+This method works in a similar way than the "Get Follow Age Info for Target" sub-action for Twitch.<br/>
+**Only one of the following arguments is required !**<br/>
+Order of arguments define their priority.
+
+For example, if targetUserName and userName are both set, targetUserName will be used to fetch user's infos.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| targetUserName | string | No | The user slug you want to get infos from. Set this one to manually specify for which user the information will be retrieved. |
+| targetUser | string | No | The user display name you want to get infos from. Set this one to manually specify for which user the information will be retrieved.  |
+| userName | string | No | The user slug you want to get infos from. Usually, triggers will set this one. |
+| user | string | No | The user display name you want to get infos from. Usually, triggers will set this one too. |
+
+**Returned arguments**
+
+If the target user is following your channel, these arguments will be set accordingly. Otherwise, none of these will be set.
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| followDate | DateTime | User's follow date. |
+| followAgeLong | string | Follow age in long format. Ex: 1 year, 6 months, 2 days, 1 hour, 1 minute |
+| followAgeShort | string | Follow age in short format. Ex: 1y, 6m, 2d, 1h, 1m |
+| followAgeDays | long | Total number of days since the user followed. |
+| followAgeMinutes | long | Total number of minutes since the user followed. |
+| followAgeSeconds | long | Total number of seconds since the user followed. |
+| followUser | string | Name of user you fetched info for. |
+| followUserName | string | Slug of user you fetched info for. |
+| followUserId | long | ID of user you fetched info for. |
 
 ## Polls
 
