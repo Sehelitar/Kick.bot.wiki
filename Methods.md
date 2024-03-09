@@ -330,6 +330,19 @@ If the target user is following your channel, these arguments will be set accord
 | followUserName | string | Slug of user you fetched info for. |
 | followUserId | long | ID of user you fetched info for. |
 
+### PickRandomActiveUser
+
+Pick a random active user. "Activities" include : chat messages, follow, sub, gifting subs, etc...
+Basically any action that involves a user updates its internal activity time.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| interval | int | No | Pick a user that has been active in the last X seconds. Default: 600 seconds (10m). |
+
+**Returned arguments**
+
+This method set the same collection of arguments as [GetUserInfos](https://github.com/Sehelitar/Kick.bot/wiki/Methods#getuserinfos) method.
+
 ## Polls
 
 ### StartPoll
