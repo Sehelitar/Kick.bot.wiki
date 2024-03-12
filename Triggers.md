@@ -143,7 +143,7 @@ A command was triggered from chat by the command is on cooldown.
 
 ### Chat Message Deleted
 
-A message have been deleted by a moderator/broadcaster.
+A message has been deleted by a moderator/broadcaster.
 
 | Argument | Type | Always set | Value |
 | :------- | :--- | :--------- | :---- |
@@ -151,7 +151,7 @@ A message have been deleted by a moderator/broadcaster.
 
 ### User TO
 
-A user have been temporarily banned.
+A user has been temporarily banned.
 
 | Argument | Type | Always set | Value |
 | :------- | :--- | :--------- | :---- |
@@ -168,7 +168,7 @@ A user have been temporarily banned.
 
 ### User Banned
 
-A user have been permanently banned.
+A user has been permanently banned.
 
 | Argument | Type | Always set | Value |
 | :------- | :--- | :--------- | :---- |
@@ -180,7 +180,21 @@ A user have been permanently banned.
 | createdById | long | Yes | ID of the moderator/broadcaster that banned the user. |
 | createdByUsername | long | Yes | User slug of the moderator/broadcaster that banned the user. |
 | createdByDisplayName | long | Yes | Display name of the moderator/broadcaster that banned the user. |
-| reason | string | Yes  | Ban reason. Can be an empty string if no reason was given.
+| reason | string | Yes  | Ban reason. Can be an empty string if no reason was given. |
+
+### User Unbanned
+
+A user has been unbanned.
+
+| Argument | Type | Always set | Value |
+| :------- | :--- | :--------- | :---- |
+| user | string | Yes | Display name of the unbanned user. |
+| userName | string | Yes | User slug of the unbanned user. |
+| userId | string | Yes | User ID of the unbanned user. |
+| userType | string | Yes | Always set to ``kick``. |
+| deletedById | long | Yes | ID of the moderator/broadcaster that unbanned the user. |
+| deletedByUsername | long | Yes | User slug of the moderator/broadcaster that unbanned the user. |
+| deletedByDisplayName | long | Yes | Display name of the moderator/broadcaster that unbanned the user. |
 
 ## Polls
 

@@ -406,7 +406,7 @@ Fetch clips from a channel.
 
 Example : to fetch the most viewed clip this week, set ``count=1``, ``orderBy=view`` and ``timeRange=week``.
 
-This method will set a few argumuments back :
+This method will set a few arguments back :
 
 | Argument | Type | Value  |
 | :------- | :--- | :----- |
@@ -418,3 +418,18 @@ This method will set a few argumuments back :
 
 **Note** : ``{X}`` is replaced with the clip number in the list.
 For example, if your requested 3 clips, ``clip0.id``, ``clip1.id`` and ``clip2.id`` will be set and so on.
+
+### GetClipMP4URL
+
+Get MP4 video link for a given clip.
+> ⚠️ **Note:** Kick needs to transcode the video stream to a MP4 file. This process can take a few seconds to run, so expect this method to take some time to complete.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| clipId | string | Yes | ID of the clip you want to convert. |
+
+This method will set a few arguments back :
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| clipLink | string | Clip link to MP4 file. |
