@@ -274,30 +274,20 @@ Remove a VIP from your channel.
 
 ## Fetch infos
 
-### GetUserInfos
-
-This method works in a similar way than the "Get User Info for Target" sub-action for Twitch.<br/>
-**Only one of the following arguments is required !**<br/>
-Order of arguments define their priority.
-
-For example, if targetUserName and userName are both set, targetUserName will be used to fetch user's infos.
-
-| Argument | Type | Required | Value |
-| :------- | :--- | :------- | :---- |
-| targetUserName | string | No | The user slug you want to get infos from. Set this one to manually specify for which user the information will be retrieved. |
-| targetUser | string | No | The user display name you want to get infos from. Set this one to manually specify for which user the information will be retrieved.  |
-| userName | string | No | The user slug you want to get infos from. Usually, triggers will set this one. |
-| user | string | No | The user display name you want to get infos from. Usually, triggers will set this one too. |
-
-**Returned arguments**
-
-You can find a list of returned arguments here :
-
-https://docs.streamer.bot/api/sub-actions/twitch/user/get-user-info-for-target
-
 ### GetBroadcasterInfos
 
 This method is similar to GetUserInfos, but to fetch infos from the channel owner. No arguments are required.
+
+### GetChannelCounters
+
+Get follower and viewer counts.
+
+**Returned arguments**
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| followerCount | long | Follower count. |
+| viewerCount | int | Viewer count. This argument is only set when live. |
 
 ### GetFollowAgeInfo
 
@@ -329,6 +319,27 @@ If the target user is following your channel, these arguments will be set accord
 | followUser | string | Name of user you fetched info for. |
 | followUserName | string | Slug of user you fetched info for. |
 | followUserId | long | ID of user you fetched info for. |
+
+### GetUserInfos
+
+This method works in a similar way than the "Get User Info for Target" sub-action for Twitch.<br/>
+**Only one of the following arguments is required !**<br/>
+Order of arguments define their priority.
+
+For example, if targetUserName and userName are both set, targetUserName will be used to fetch user's infos.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| targetUserName | string | No | The user slug you want to get infos from. Set this one to manually specify for which user the information will be retrieved. |
+| targetUser | string | No | The user display name you want to get infos from. Set this one to manually specify for which user the information will be retrieved.  |
+| userName | string | No | The user slug you want to get infos from. Usually, triggers will set this one. |
+| user | string | No | The user display name you want to get infos from. Usually, triggers will set this one too. |
+
+**Returned arguments**
+
+You can find a list of returned arguments here :
+
+https://docs.streamer.bot/api/sub-actions/twitch/user/get-user-info-for-target
 
 ### PickRandomActiveUser
 
