@@ -284,8 +284,8 @@ Get follower and viewer counts.
 
 **Returned arguments**
 
-| Argument | Type | Required | Value |
-| :------- | :--- | :------- | :---- |
+| Argument | Type | Value |
+| :------- | :--- | :---- |
 | followerCount | long | Follower count. |
 | viewerCount | int | Viewer count. This argument is only set when live. |
 
