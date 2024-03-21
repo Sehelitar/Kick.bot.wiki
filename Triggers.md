@@ -33,9 +33,9 @@ A chatter sent a message in your chatroom.
 
 | Argument | Type | Always set | Value |
 | :------- | :--- | :--------- | :---- |
-| user | string | Yes | Display name of the user that called this command. |
-| userName | string | Yes | User slug of the user that called this command. |
-| userId | string | Yes | User ID of the user that called this command. |
+| user | string | Yes | Display name of the user that sent this message. |
+| userName | string | Yes | User slug of the user that sent this message. |
+| userId | string | Yes | User ID of the user that sent this message. |
 | userType | string | Yes | Always set to ``kick``. |
 | isSubscribed | bool | Yes | Indicates whether the user is currently subscribed to the channel. |
 | isModerator | bool | Yes | Indicates whether the user is a moderator of the channel. |
@@ -143,11 +143,24 @@ A command was triggered from chat by the command is on cooldown.
 
 ### Chat Message Deleted
 
-A message has been deleted by a moderator/broadcaster.
+A message has been deleted by a moderator/broadcaster.\
+If the deleted message has been sent recently, this trigger will set all the following arguments.\
+If **more than 300 messages** were sent in the meantime, the ``msgId`` will be the only argument set.
 
 | Argument | Type | Always set | Value |
 | :------- | :--- | :--------- | :---- |
-| message  | string | Yes | Message ID |
+| msgId  | string | Yes | Message ID |
+| user | string | No | Display name of the user that sent this message. |
+| userName | string | No | User slug of the user that sent this message. |
+| userId | string | No | User ID of the user that sent this message. |
+| userType | string | No | Always set to ``kick``. |
+| isSubscribed | bool | No | Indicates whether the user is currently subscribed to the channel. |
+| isModerator | bool | No | Indicates whether the user is a moderator of the channel. |
+| isVip | bool | No | Indicates whether the user is a VIP of the channel. |
+| chatroomId | long | No | Chatroom ID. |
+| role | int | No | 0 = Viewer, 1 = VIP, 2 = Mods, 3 = Broadcaster. |
+| color | string | No | Hexadecimal color code. |
+| message | string | No | Message content. |
 
 ### User TO
 
