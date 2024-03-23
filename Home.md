@@ -33,4 +33,4 @@ If you have questions or requests, you can also [start a discussion](https://git
 
 ## License
 
-This project is distributed under MIT License.
+This project (both source code and releases) are distributed under AGPL 3 license. All versions prior to 0.3.6 update are available under MIT licence.
