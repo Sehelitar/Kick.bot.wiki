@@ -65,6 +65,14 @@ Reply to someone else's message.
 > **Note** : If you reply to a message in an action that was called by a message/command trigger, all these arguments but
 your reply will already be set.
 
+### DeleteMessage
+
+Delete a message in chat.
+
+| Argument | Type | Required | Value  |
+| :------- | :--- | :------- | :----- |
+| msgId  | sstring | Yes | Id of the message you want to delete. |
+
 ### ClearChat
 
 Clear chat and remove all messages.
@@ -337,9 +345,43 @@ For example, if targetUserName and userName are both set, targetUserName will be
 
 **Returned arguments**
 
-You can find a list of returned arguments here :
+All these arguments are set when a user that match the request have been found.
 
-https://docs.streamer.bot/api/sub-actions/twitch/user/get-user-info-for-target
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| targetUser | string | Display name of the user. |
+| targetUserName | string | User slug of the user. |
+| targetUserId | string | ID of the user. |
+| targetDescription | string | User's bio. |
+| targetDescriptionEscaped | string | User's escaped bio. |
+| targetUserProfileImageUrl | string | User's profile picture URL. |
+| targetUserProfileImageUrlEscaped | string | User's profile picture URL (escaped). |
+| targetUserProfileImageEscaped | string | User's profile picture URL. |
+| targetUserType | string | Possible values : "partner", "affiliate", or an empty string. |
+| targetIsAffiliate | bool | Is the user an affiliate. |
+| targetIsPartner | bool | Is the user a partner. |
+| targetFollowers | int | User's follower count. |
+| targetLastActive | DateTime | Last time this user was seen. |
+| targetPreviousActive | DateTime | Same as ``targetLastActive`` |
+| targetIsSubscribed | bool | Is the user a subscriber of the channel. |
+| targetSubscriptionTier | int | Which sub tier this user have. Possible values : 1000 = Sub, 0 = Not Sub  |
+| targetIsModerator | bool | Is the user a mod. |
+| targetIsVip | bool | Is the user a VIP. |
+| targetIsFollowing | bool | Is the user following the channel. |
+| targetChannelTitle | string | User's channel title, if any. |
+| createdAt | DateTime | Account creation date. |
+| accountAge | int | Account age. |
+| game | string | User's stream category, from current or previous livestream if any. |
+| gameId | int | User's stream category id, from current or previous livestream if any. |
+| tagCount | int | Total tags count, from current or previous livestream if any. |
+| tags | string[] | Tags list, from current or previous livestream if any. |
+| tagsDelimited | string | Comma-separated tags list, from current or previous livestream if any. |
+| targetIsLive | string | Is the user live. |
+| targetLiveThumbnail | string | User's stream thumbnail, if any. |
+| targetLiveViewers | int | User's stream current viewers count. |
+| targetLiveStartedAt | DateTime | User's live starting date. |
+| targetLiveDuration | int | User's live duration, in seconds. |
+| targetLiveMature | bool | Indicate if user's livestream is restricted to a mature audience. |
 
 ### PickRandomActiveUser
 
