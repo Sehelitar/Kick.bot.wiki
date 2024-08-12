@@ -53,6 +53,10 @@ A chatter sent a message in your chatroom.
 | bits | int | Yes | This feature is currently unsupported on Kick, so this will always be ``0``. |
 | isAction | bool | Yes | This feature is currently unsupported on Kick, so this will always be ``false``. |
 | isReply | bool | Yes | Indicates whether this message is a reply or not. |
+| reply.msg.id | string | No | If isReply = true, this is the original message ID. |
+| reply.msg.content | string | No | If isReply = true, this is the original message content. |
+| reply.sender.id | string | No | If isReply = true, this is the original sender ID. |
+| reply.sender.username | string | No | If isReply = true, this is the original sender username. |
 | firstMessage | bool | Yes | Indicates if this is the first message this user posted in your chat. |
 | pinnableMessage | string | Yes | Serialized message to use when calling the ``PinMessage`` method. |
 | isCommand | bool | Yes | Indicates whether this message is a command (matching an existing command) or not. |
