@@ -91,6 +91,21 @@ A message is now pinned in chat.
 
 A pinned message has been unpinned. There are no argument set with this trigger.
 
+### Chat config updated
+
+Chat configuration changed.
+
+| Argument | Type | Always set | Value |
+| :------- | :--- | :--------- | :---- |
+| emotesOnly | bool | Yes | Is emotes-only mode enabled. |
+| subsOnly | bool | Yes | Is subs-only mode enabled. |
+| followersOnly | bool | Yes | Is followers-only mode enabled. |
+| followersOnlyMinDuration | long | Yes | Minimum follow-age before being able to chat (minutes). |
+| slowMode | bool | Yes | Is slow mode enabled. |
+| slowModeInterval | long | Yes | Slow mode delay (seconds). |
+| botProtection | bool | Yes | Is bot protection active. (time-limited) |
+| botProtectionRemaining | long | Yes | Time left before bot-protection turns itself off. |
+
 ## Commands
 
 ### Chat Command (Any)
@@ -380,3 +395,18 @@ Another broadcaster raided your channel.
 | :------- | :--- | :--------- | :---- |
 | user | string | Yes | Display name of the broadcaster that raided your channel. |
 | viewers | int | Yes | Number of users coming from the raid. |
+
+## Rewards
+
+### Reward Redeemed
+
+A viewer redeemed a reward.
+
+| Argument | Type | Always set | Value |
+| :------- | :--- | :--------- | :---- |
+| user | string | Yes | Display name of the redeemer. |
+| userId | string | Yes | ID of the redeemer. |
+| redeemId | string | Yes | Identifies a user/reward link. |
+| rewardId | string | Yes | Original reward ID. |
+| rewardTitle | string | Yes | Original reward title. |
+| rewardUserInput | string | Yes | Text sent by the user when redeeming this reward. |

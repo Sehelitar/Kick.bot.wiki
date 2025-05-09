@@ -10,9 +10,11 @@ Now, go to the freshly installed action ``KickBot`` and edit the code sub-action
 
 ![Edit sub-action](img/edit_subaction.png)
 
-A new window will open. At the bottom, click on the ``References`` tab, do a right-click in the white box and click ``Add reference from file...`` and add both DLL.
+A new window will open. At the bottom, click on the ``References`` tab, do a right-click in the white box and click ``Add reference from file...`` and add Kick.bot.dll.
 
 ![Add references](img/add_references.png)
+
+*Note: Kick.dll doesn't exist anymore. Only Kick.bot.dll is required*
 
 ![Refs added](img/references_added.png)
 
@@ -20,27 +22,20 @@ Then click on ``Compile`` and check in the ``Compiling Log`` tab that everything
 
 ![Compile](img/compilation_res.png)
 
-Click on ``OK`` to close this window. At this point, a Kick Login window should appear.
-You just have to authenticate yourself on Kick, the window will close by itself once it's done.
+Click on ``OK`` to close this window. At this point, the configuration window should appear.
+Authenticate yourself on Kick and you're good to go.
 
 A Windows notification will appear to confirm your authentication is successful. If you don't see the notification, check if they are not muted because of Windows' "Do Not Disturb" mode.
 
 # Dedicated Bot Account
 
-If you want to use a dedicated bot account with this extension, you will have to :
+If you want to use a dedicated bot account with this extension, you can now do that using the configuration window.
 
-- Authenticate with your bot account on Kick
-- Modify the C# code in the ``KickBot`` action to manually change your channel slug name. The slug name is what is shown in the browser URL when people join your channel. Ex: https://kick.com/your-channel-here
-
-**Note** : You will have to do this everytime you update/re-import the ``KickBot`` action.
-
-**Note 2** : If you need to disconnect your own account to connect a bot account, stop the bot, delete the ``Streamer.bot.exe.WebView2`` folder and restart it. The login window will open again.
-
-![Methods list](img/bot_account.png)
+To re-open the configuration window, run the KickBot action using a test trigger. The default Execute() method will be executed, and the window should appear.
 
 # Upgrades
 
-Most upgrades are easy and require a simple DLL swap. Shutdown Streamer.bot and replace both DLL in the ``dlls`` folder with the new ones, then restart it.
+Most upgrades are easy and require a simple DLL swap. Shutdown Streamer.bot and replace Kick.bot.dll in the ``dlls`` folder with the new one, then restart it.
 
 Some upgrades might require to re-import an updated action that will replace the current one. You will have to follow the installation process again and add the missing references to make it work.
 

@@ -12,7 +12,7 @@ You will get :
 
 Compatible only with Streamer.bot **> 0.2.0**
 
-**Kick.bot is NOT endorsed in any way by Streamer.bot and are 2 completly independant projects.**
+**Kick.bot is NOT endorsed in any way by either Kick or Streamer.bot and are completly independant projects.**
 
 ## Help & Support
 

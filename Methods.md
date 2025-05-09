@@ -49,6 +49,14 @@ Send a message in chat.
 | Argument | Type | Required | Value  |
 | :------- | :--- | :------- | :----- |
 | message  | string | Yes | The message you want to send. |
+| useBotProfile | bool | No | If specified, indicates which account you want to use. |
+
+This method will set a few argumuments back :
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| msgId | string | Sent message ID. |
+| pinnableMessage | string | Useful if you want to pin this message right after sending it. |
 
 ### SendReply
 
@@ -61,9 +69,17 @@ Reply to someone else's message.
 | msgId | string | Yes | Id of the message you are replying to. |
 | user | long | Yes | Username of the user you are replying to. |
 | userId | string | Yes | Id of the user you are replying to. |
+| useBotProfile | bool | No | If specified, indicates which account you want to use. |
 
 > **Note** : If you reply to a message in an action that was called by a message/command trigger, all these arguments but
 your reply will already be set.
+
+This method will set a few argumuments back :
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| msgId | string | Sent message ID. |
+| pinnableMessage | string | Useful if you want to pin this message right after sending it. |
 
 ### DeleteMessage
 
@@ -77,6 +93,30 @@ Delete a message in chat.
 
 Clear chat and remove all messages.
 No arguments are required.
+
+### ChatAccountAge
+
+Enable/disable/toggle account age verification.
+If ``duration`` is not set, this verification will be disabled.
+
+| Argument | Type | Required | Value  |
+| :------- | :--- | :------- | :----- |
+| duration | int | No | Set this to enable account age verification and how old an account must be (in minutes) to be able to talk in chat. |
+
+This method will set a few argumuments back :
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| chatEmotesOnly | bool | Is chat emotes only mode enabled. |
+| chatFollowersOnly | bool | Is chat followers only mode enabled. |
+| chatFollowersSince | long | Follow duration required to be able to talk in chat. |
+| chatSlowMode | bool | Is chat slow mode enabled. |
+| chatSlowModeInterval | long | Interval users have to wait before being able to send another one. |
+| chatSubsOnly | bool | Is chat subs only mode enabled. |
+| chatBotProtection | bool | Is chat bot protection enabled. |
+| chatBotProtectionRemaining | long | For how long the bot protection will remain active. |
+| chatBotAccountAgeSince | long | How old an account must be to be able to talk in chat. |
+| chatBotAccountAgeRequired | bool | Is account age verification active. |
 
 ### ChatBotProtection
 
@@ -98,6 +138,8 @@ This method will set a few argumuments back :
 | chatSubsOnly | bool | Is chat subs only mode enabled. |
 | chatBotProtection | bool | Is chat bot protection enabled. |
 | chatBotProtectionRemaining | long | For how long the bot protection will remain active. |
+| chatBotAccountAgeSince | long | How old an account must be to be able to talk in chat. |
+| chatBotAccountAgeRequired | bool | Is account age verification active. |
 
 ### ChatEmotesOnly
 
@@ -120,6 +162,8 @@ This method will set a few argumuments back :
 | chatSubsOnly | bool | Is chat subs only mode enabled. |
 | chatBotProtection | bool | Is chat bot protection enabled. |
 | chatBotProtectionRemaining | long | For how long the bot protection will remain active. |
+| chatBotAccountAgeSince | long | How old an account must be to be able to talk in chat. |
+| chatBotAccountAgeRequired | bool | Is account age verification active. |
 
 ### ChatFollowersOnly
 
@@ -142,6 +186,8 @@ This method will set a few argumuments back :
 | chatSubsOnly | bool | Is chat subs only mode enabled. |
 | chatBotProtection | bool | Is chat bot protection enabled. |
 | chatBotProtectionRemaining | long | For how long the bot protection will remain active. |
+| chatBotAccountAgeSince | long | How old an account must be to be able to talk in chat. |
+| chatBotAccountAgeRequired | bool | Is account age verification active. |
 
 ### ChatSlowMode
 
@@ -164,6 +210,8 @@ This method will set a few argumuments back :
 | chatSubsOnly | bool | Is chat subs only mode enabled. |
 | chatBotProtection | bool | Is chat bot protection enabled. |
 | chatBotProtectionRemaining | long | For how long the bot protection will remain active. |
+| chatBotAccountAgeSince | long | How old an account must be to be able to talk in chat. |
+| chatBotAccountAgeRequired | bool | Is account age verification active. |
 
 ### ChatSubsOnly
 
@@ -186,6 +234,8 @@ This method will set a few argumuments back :
 | chatSubsOnly | bool | Is chat subs only mode enabled. |
 | chatBotProtection | bool | Is chat bot protection enabled. |
 | chatBotProtectionRemaining | long | For how long the bot protection will remain active. |
+| chatBotAccountAgeSince | long | How old an account must be to be able to talk in chat. |
+| chatBotAccountAgeRequired | bool | Is account age verification active. |
 
 ### PinMessage
 
@@ -411,21 +461,15 @@ Create and start a new poll.
 
 ## Stream Management
 
-### ChangeCategory
+### ChangeStreamInfo
 
-Change stream category. Only works when live.
-
-| Argument | Type | Required | Value |
-| :------- | :--- | :------- | :---- |
-| category | string | Yes | Stream category. Will try to match the closest category in internal Kick's database. |
-
-### ChangeTitle
-
-Change stream title. Only works when live.
+Change stream informations.
 
 | Argument | Type | Required | Value |
 | :------- | :--- | :------- | :---- |
-| title | string | Yes | Stream title. |
+| category | string | No | Stream category. Will try to match the closest category in internal Kick's database. |
+| title | string | No | Stream title. |
+| isMature | bool | No | Indicate that your stream is targetting a mature audience. |
 
 ### MakeClip
 
@@ -434,7 +478,7 @@ Save a moment of your stream by making a clip. Only works when live.
 | Argument | Type | Required | Value |
 | :------- | :--- | :------- | :---- |
 | title | string | No | Clip title. By default, will be set to the current date and time. |
-| duration | int | No | Clip duration in seconds. Maximum value: 90. Default: 30. |
+| duration | int | No | Clip duration in seconds. Maximum value: 60. Default: 30. |
 | skip | int | No | Skip the last X seconds. Maximum value: 89. Default: 0, meaning clip will end at the moment the method was called. |
 
 This method will set a few argumuments back :
@@ -472,7 +516,7 @@ This method will set a few arguments back :
 **Note** : ``{X}`` is replaced with the clip number in the list.
 For example, if your requested 3 clips, ``clip0.id``, ``clip1.id`` and ``clip2.id`` will be set and so on.
 
-### GetClipMP4URL
+### GetClipVideoURL
 
 Get MP4 video link for a given clip.
 > ⚠️ **Note:** Kick needs to transcode the video stream to a MP4 file. This process can take a few seconds to run, so expect this method to take some time to complete.
@@ -486,3 +530,103 @@ This method will set a few arguments back :
 | Argument | Type | Value  |
 | :------- | :--- | :----- |
 | clipLink | string | Clip link to MP4 file. |
+
+## Rewards / Redemptions
+
+### CreateReward
+
+Create a new reward redeemable with channel points.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| rewardTitle | string | Yes | Reward title. |
+| rewardDescription | string | Yes | Reward short description explaining what it does. |
+| rewardBackgroundColor | string | Yes | Hexadecimal (#RRGGBB) color code. Ex: ``#000000`` is black, ``#FF0000`` is red. |
+| rewardCost | long | Yes | Reward cost in channel points. |
+| rewardEnabled | bool | No | Indicates if the reward is enabled and visible in the rewards list. Default is ``true``. |
+| rewardPaused | bool | No | Indicates if the reward is paused. A paused reward is visible in the rewards list but viewers won't be able to redeem it. Default is ``false``. |
+| rewardUserInputRequired | bool | No | If ``true``, someone redeeming this reward will be able to write some text that will be available in the corresponding trigger. Default is ``false``. |
+| rewardPrompt | string | No\* | Prompt displayed to the user when input is required. |
+| rewardRedemptionSkipQueue | bool | No | Indicates if the reward will skip the redemption queue. If ``true``, redemptions will be automatically accepted and skip the queue. Default is ``false``. |
+
+* Yes if ``rewardUserInputRequired`` is ``true``, No otherwise.
+
+This method will set a few arguments back :
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| rewardId | string | The newly created reward ID. |
+
+### UpdateReward
+
+Update an existing reward.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| rewardId | string | Yes | Reward ID. |
+| rewardTitle | string | No | Reward title. |
+| rewardDescription | string | No | Reward short description explaining what it does. |
+| rewardBackgroundColor | string | No | Hexadecimal (#RRGGBB) color code. Ex: ``#000000`` is black, ``#FF0000`` is red. |
+| rewardCost | long | No | Reward cost in channel points. |
+| rewardEnabled | bool | No | Indicates if the reward is enabled and visible in the rewards list. Default is ``true``. |
+| rewardPaused | bool | No | Indicates if the reward is paused. A paused reward is visible in the rewards list but viewers won't be able to redeem it. Default is ``false``. |
+| rewardUserInputRequired | bool | No | If ``true``, someone redeeming this reward will be able to write some text that will be available in the corresponding trigger. Default is ``false``. |
+| rewardPrompt | string | No\* | Prompt displayed to the user when input is required. |
+| rewardRedemptionSkipQueue | bool | No | Indicates if the reward will skip the redemption queue. If ``true``, redemptions will be automatically accepted and skip the queue. Default is ``false``. |
+
+* Yes if ``rewardUserInputRequired`` is ``true``, No otherwise.
+
+### DeleteReward
+
+Delete a reward permanently.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| rewardId | string | Yes | Reward ID. |
+
+### ReloadRewards
+
+Reload the rewards list. This affect the trigger context-menu.
+
+**Note: This is automatically called internally and should be called only when you change rewards settings outside of the bot.**
+
+### GetRedemptionsList
+
+Delete a reward permanently.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| rewardId | string | No | Use this to filter redemptions for a specific reward. |
+
+This method will set a few arguments back :
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| redemptionsCount | string | Redemptions count. |
+| redemption<X>Id | string | Redemption ID. |
+| redemption<X>RewardId | string | Linked reward ID. |
+| redemption<X>RewardTitle | string | Linked reward title. |
+| redemption<X>TransactionId | string | Internal transaction ID. (Unused) |
+| redemption<X>UserId | long | User ID that redeemed the reward. |
+| redemption<X>Username | string | Username that redeemed the reward. |
+| redemption<X>UsernameColor | string | Prefered color of user's name. |
+| redemption<X>Status | string | Redemption status. |
+| redemption<X>ChannelId | string | Original channel ID. |
+
+\<X\> must be replaced by a number between 0 and ``redemptionsCount`` excluded.
+
+### AcceptRedemption
+
+Accept a user reward redemption.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| redemptionId | string | Yes | Redemption ID. |
+
+### RejectRedemption
+
+Reject a user reward redemption.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| redemptionId | string | Yes | Redemption ID. |
