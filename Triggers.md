@@ -419,19 +419,19 @@ A new prediction just started.
 
 | Argument | Type | Always set | Value |
 | :------- | :--- | :----- | :----- |
-| predictionId | string | Prediction ID. |
-| predictionTitle | string | Prediction title. |
-| predictionState | string | Current prediction state. Can be ACTIVE, LOCKED, RESOLVED or CANCELLED. |
-| predictionDuration | long | Duration in seconds of the prediction. |
-| predictionCreatedAt | DateTime | Prediction stating date. |
-| predictionUpdatedAt | DateTime | Last prediction update date. |
-| predictionLockedAt | DateTime | Prediction lock date. |
-| predictionOutcomesCount | long | Number of possible outcomes. |
-| predictionOutcome<X>Id | string | Prediction's outcome ID. |
-| predictionOutcome<X>Title | string | Prediction's outcome title. |
-| predictionOutcome<X>TotalVoteAmount | long | Prediction's outcome total channel points spent. |
-| predictionOutcome<X>VoteCount | long | Prediction's outcome vote count. |
-| predictionOutcome<X>ReturnRate | double | Prediction's outcome return rate. |
+| predictionId | string | Yes | Prediction ID. |
+| predictionTitle | string | Yes | Prediction title. |
+| predictionState | string | Yes | Current prediction state. Can be ACTIVE, LOCKED, RESOLVED or CANCELLED. |
+| predictionDuration | long | Yes | Duration in seconds of the prediction. |
+| predictionCreatedAt | DateTime | Yes | Prediction stating date. |
+| predictionUpdatedAt | DateTime | Yes | Last prediction update date. |
+| predictionLockedAt | DateTime | Yes | Prediction lock date. |
+| predictionOutcomesCount | long | Yes | Number of possible outcomes. |
+| predictionOutcome<X>Id | string | Yes | Prediction's outcome ID. |
+| predictionOutcome<X>Title | string | Yes | Prediction's outcome title. |
+| predictionOutcome<X>TotalVoteAmount | long | Yes | Prediction's outcome total channel points spent. |
+| predictionOutcome<X>VoteCount | long | Yes | Prediction's outcome vote count. |
+| predictionOutcome<X>ReturnRate | double | Yes | Prediction's outcome return rate. |
 
 ### Prediction Updated
 
@@ -439,19 +439,19 @@ Prediction state updated. Used to refresh outcomes votes and amount of points us
 
 | Argument | Type | Always set | Value |
 | :------- | :--- | :----- | :----- |
-| predictionId | string | Prediction ID. |
-| predictionTitle | string | Prediction title. |
-| predictionState | string | Current prediction state. Can be ACTIVE, LOCKED, RESOLVED or CANCELLED. |
-| predictionDuration | long | Duration in seconds of the prediction. |
-| predictionCreatedAt | DateTime | Prediction stating date. |
-| predictionUpdatedAt | DateTime | Last prediction update date. |
-| predictionLockedAt | DateTime | Prediction lock date. |
-| predictionOutcomesCount | long | Number of possible outcomes. |
-| predictionOutcome<X>Id | string | Prediction's outcome ID. |
-| predictionOutcome<X>Title | string | Prediction's outcome title. |
-| predictionOutcome<X>TotalVoteAmount | long | Prediction's outcome total channel points spent. |
-| predictionOutcome<X>VoteCount | long | Prediction's outcome vote count. |
-| predictionOutcome<X>ReturnRate | double | Prediction's outcome return rate. |
+| predictionId | string | Yes | Prediction ID. |
+| predictionTitle | string | Yes | Prediction title. |
+| predictionState | string | Yes | Current prediction state. Can be ACTIVE, LOCKED, RESOLVED or CANCELLED. |
+| predictionDuration | long | Yes | Duration in seconds of the prediction. |
+| predictionCreatedAt | DateTime | Yes | Prediction stating date. |
+| predictionUpdatedAt | DateTime | Yes | Last prediction update date. |
+| predictionLockedAt | DateTime | Yes | Prediction lock date. |
+| predictionOutcomesCount | long | Yes | Number of possible outcomes. |
+| predictionOutcome<X>Id | string | Yes | Prediction's outcome ID. |
+| predictionOutcome<X>Title | string | Yes | Prediction's outcome title. |
+| predictionOutcome<X>TotalVoteAmount | long | Yes | Prediction's outcome total channel points spent. |
+| predictionOutcome<X>VoteCount | long | Yes | Prediction's outcome vote count. |
+| predictionOutcome<X>ReturnRate | double | Yes | Prediction's outcome return rate. |
 
 ### Prediction Locked
 
@@ -459,19 +459,19 @@ Prediction is now locked. Viewers can no longer use their point to vote.
 
 | Argument | Type | Always set | Value |
 | :------- | :--- | :----- | :----- |
-| predictionId | string | Prediction ID. |
-| predictionTitle | string | Prediction title. |
-| predictionState | string | Current prediction state. Can be ACTIVE, LOCKED, RESOLVED or CANCELLED. |
-| predictionDuration | long | Duration in seconds of the prediction. |
-| predictionCreatedAt | DateTime | Prediction stating date. |
-| predictionUpdatedAt | DateTime | Last prediction update date. |
-| predictionLockedAt | DateTime | Prediction lock date. |
-| predictionOutcomesCount | long | Number of possible outcomes. |
-| predictionOutcome<X>Id | string | Prediction's outcome ID. |
-| predictionOutcome<X>Title | string | Prediction's outcome title. |
-| predictionOutcome<X>TotalVoteAmount | long | Prediction's outcome total channel points spent. |
-| predictionOutcome<X>VoteCount | long | Prediction's outcome vote count. |
-| predictionOutcome<X>ReturnRate | double | Prediction's outcome return rate. |
+| predictionId | string | Yes | Prediction ID. |
+| predictionTitle | string | Yes | Prediction title. |
+| predictionState | string | Yes | Current prediction state. Can be ACTIVE, LOCKED, RESOLVED or CANCELLED. |
+| predictionDuration | long | Yes | Duration in seconds of the prediction. |
+| predictionCreatedAt | DateTime | Yes | Prediction stating date. |
+| predictionUpdatedAt | DateTime | Yes | Last prediction update date. |
+| predictionLockedAt | DateTime | Yes | Prediction lock date. |
+| predictionOutcomesCount | long | Yes | Number of possible outcomes. |
+| predictionOutcome<X>Id | string | Yes | Prediction's outcome ID. |
+| predictionOutcome<X>Title | string | Yes | Prediction's outcome title. |
+| predictionOutcome<X>TotalVoteAmount | long | Yes | Prediction's outcome total channel points spent. |
+| predictionOutcome<X>VoteCount | long | Yes | Prediction's outcome vote count. |
+| predictionOutcome<X>ReturnRate | double | Yes | Prediction's outcome return rate. |
 
 ### Prediction Resolved
 
@@ -479,21 +479,21 @@ Prediction is now resolved and a winning outcome have been selected.
 
 | Argument | Type | Always set | Value |
 | :------- | :--- | :----- | :----- |
-| predictionId | string | Prediction ID. |
-| predictionTitle | string | Prediction title. |
-| predictionState | string | Current prediction state. Can be ACTIVE, LOCKED, RESOLVED or CANCELLED. |
-| predictionDuration | long | Duration in seconds of the prediction. |
-| predictionCreatedAt | DateTime | Prediction stating date. |
-| predictionUpdatedAt | DateTime | Last prediction update date. |
-| predictionLockedAt | DateTime | Prediction lock date. |
-| predictionOutcomesCount | long | Number of possible outcomes. |
-| predictionOutcome<X>Id | string | Prediction's outcome ID. |
-| predictionOutcome<X>Title | string | Prediction's outcome title. |
-| predictionOutcome<X>TotalVoteAmount | long | Prediction's outcome total channel points spent. |
-| predictionOutcome<X>VoteCount | long | Prediction's outcome vote count. |
-| predictionOutcome<X>ReturnRate | double | Prediction's outcome return rate. |
-| predictionWinningOutcomeId | string | Prediction's winning outcome ID. |
-| predictionWinningOutcomeIndex | long | Prediction's winning outcome index. |
+| predictionId | string | Yes | Prediction ID. |
+| predictionTitle | string | Yes | Prediction title. |
+| predictionState | string | Yes | Current prediction state. Can be ACTIVE, LOCKED, RESOLVED or CANCELLED. |
+| predictionDuration | long | Yes | Duration in seconds of the prediction. |
+| predictionCreatedAt | DateTime | Yes | Prediction stating date. |
+| predictionUpdatedAt | DateTime | Yes | Last prediction update date. |
+| predictionLockedAt | DateTime | Yes | Prediction lock date. |
+| predictionOutcomesCount | long | Yes | Number of possible outcomes. |
+| predictionOutcome<X>Id | string | Yes | Prediction's outcome ID. |
+| predictionOutcome<X>Title | string | Yes | Prediction's outcome title. |
+| predictionOutcome<X>TotalVoteAmount | long | Yes | Prediction's outcome total channel points spent. |
+| predictionOutcome<X>VoteCount | long | Yes | Prediction's outcome vote count. |
+| predictionOutcome<X>ReturnRate | double | Yes | Prediction's outcome return rate. |
+| predictionWinningOutcomeId | string | Yes | Prediction's winning outcome ID. |
+| predictionWinningOutcomeIndex | long | Yes | Prediction's winning outcome index. |
 
 ### Prediction Cancelled
 
@@ -501,16 +501,16 @@ Prediction is cancelled. All points are distributed back to their owners.
 
 | Argument | Type | Always set | Value |
 | :------- | :--- | :----- | :----- |
-| predictionId | string | Prediction ID. |
-| predictionTitle | string | Prediction title. |
-| predictionState | string | Current prediction state. Can be ACTIVE, LOCKED, RESOLVED or CANCELLED. |
-| predictionDuration | long | Duration in seconds of the prediction. |
-| predictionCreatedAt | DateTime | Prediction stating date. |
-| predictionUpdatedAt | DateTime | Last prediction update date. |
-| predictionLockedAt | DateTime | Prediction lock date. |
-| predictionOutcomesCount | long | Number of possible outcomes. |
-| predictionOutcome<X>Id | string | Prediction's outcome ID. |
-| predictionOutcome<X>Title | string | Prediction's outcome title. |
-| predictionOutcome<X>TotalVoteAmount | long | Prediction's outcome total channel points spent. |
-| predictionOutcome<X>VoteCount | long | Prediction's outcome vote count. |
-| predictionOutcome<X>ReturnRate | double | Prediction's outcome return rate. |
+| predictionId | string | Yes | Prediction ID. |
+| predictionTitle | string | Yes | Prediction title. |
+| predictionState | string | Yes | Current prediction state. Can be ACTIVE, LOCKED, RESOLVED or CANCELLED. |
+| predictionDuration | long | Yes | Duration in seconds of the prediction. |
+| predictionCreatedAt | DateTime | Yes | Prediction stating date. |
+| predictionUpdatedAt | DateTime | Yes | Last prediction update date. |
+| predictionLockedAt | DateTime | Yes | Prediction lock date. |
+| predictionOutcomesCount | long | Yes | Number of possible outcomes. |
+| predictionOutcome<X>Id | string | Yes | Prediction's outcome ID. |
+| predictionOutcome<X>Title | string | Yes | Prediction's outcome title. |
+| predictionOutcome<X>TotalVoteAmount | long | Yes | Prediction's outcome total channel points spent. |
+| predictionOutcome<X>VoteCount | long | Yes | Prediction's outcome vote count. |
+| predictionOutcome<X>ReturnRate | double | Yes | Prediction's outcome return rate. |
