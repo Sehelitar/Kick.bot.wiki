@@ -533,6 +533,44 @@ This method will set a few arguments back :
 
 ## Rewards / Redemptions
 
+### GetRewardsList
+
+List existing rewards.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| rewardEnabledOnly | bool | No | Set to true to get enabled rewards only. |
+
+This method will set a few arguments back :
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| reward<X> | string | Reward ID. |
+
+Use GetReward method to get more informations about a reward.
+
+### GetReward
+
+Fetch an existing reward.
+
+| Argument | Type | Required | Value  |
+| :------- | :--- | :----- | :----- |
+| rewardId | string | No | The newly created reward ID. |
+
+This method will set a few arguments back :
+
+| Argument | Type | Value |
+| :------- | :--- | :---- |
+| rewardTitle | string | Reward title. |
+| rewardDescription | string | Reward short description explaining what it does. |
+| rewardBackgroundColor | string | Hexadecimal (#RRGGBB) color code. |
+| rewardCost | long | Reward cost in channel points. |
+| rewardEnabled | bool | Indicates if the reward is enabled and visible in the rewards list. |
+| rewardPaused | bool | Indicates if the reward is paused. A paused reward is visible in the rewards list but viewers won't be able to redeem it. |
+| rewardUserInputRequired | bool | If ``true``, someone redeeming this reward will be able to write some text that will be available in the corresponding trigger. |
+| rewardPrompt | string | Prompt displayed to the user when input is required. |
+| rewardRedemptionSkipQueue | bool | Indicates if the reward will skip the redemption queue. If ``true``, redemptions will be automatically accepted and skip the queue. |
+
 ### CreateReward
 
 Create a new reward redeemable with channel points.
@@ -592,7 +630,7 @@ Reload the rewards list. This affect the trigger context-menu.
 
 ### GetRedemptionsList
 
-Delete a reward permanently.
+List pending redemptions.
 
 | Argument | Type | Required | Value |
 | :------- | :--- | :------- | :---- |
@@ -630,3 +668,91 @@ Reject a user reward redemption.
 | Argument | Type | Required | Value |
 | :------- | :--- | :------- | :---- |
 | redemptionId | string | Yes | Redemption ID. |
+
+## Predictions
+
+### GetLatestPrediction
+
+Get the latest launched prediction. If a prediction is running, this method will return it. Otherwise, it will return the latest one is history.
+
+This method will set a few arguments back :
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| predictionId | string | Prediction ID. |
+| predictionTitle | string | Prediction title. |
+| predictionState | string | Current prediction state. Can be ACTIVE, LOCKED, RESOLVED or CANCELLED. |
+| predictionDuration | long | Duration in seconds of the prediction. |
+| predictionCreatedAt | DateTime | Prediction stating date. |
+| predictionUpdatedAt | DateTime | Last prediction update date. |
+| predictionLockedAt | DateTime | Prediction lock date. |
+| predictionOutcomesCount | long | Number of possible outcomes. |
+| predictionOutcome<X>Id | string | Prediction's outcome ID. |
+| predictionOutcome<X>Title | string | Prediction's outcome title. |
+| predictionOutcome<X>TotalVoteAmount | long | Prediction's outcome total channel points spent. |
+| predictionOutcome<X>VoteCount | long | Prediction's outcome vote count. |
+| predictionOutcome<X>ReturnRate | double | Prediction's outcome return rate. |
+| predictionWinningOutcomeId | string | Prediction's winning outcome ID. |
+| predictionWinningOutcomeIndex | long | Prediction's winning outcome index. () |
+
+\<X\> will be either 0 or 1 since predictions can only have 2 outcomes for now.
+Winning outcome arguments will be only set if ``predictionState`` is ``RESOLVED``.
+
+### GetRecentPredictions
+
+Get a simplified list of recent predictions. Used to rerun a previous prediction.
+This method has no parameter.
+
+This method will set a few arguments back :
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| predictionsCount | long | Predictions count. |
+| prediction<X>Id | string | Prediction ID. |
+| prediction<X>Title | string | Prediction title. |
+| prediction<X>Duration | long | Duration in seconds of the prediction. |
+| prediction<X>Outcome<Y>Title | string | Prediction's outcome title. |
+
+<X> will increment for each prediction, <Y> will increment for each possible outcome.
+
+### CreatePrediction
+
+Start a new prediction. Only works if no prediction is running (status ACTIVE or LOCKED).
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| predictionTitle | string | Yes | Prediction title. |
+| predictionDuration | long | Yes | Duration in seconds of the prediction. |
+| predictionOutcome0 | string | Yes | Prediction's first outcome title. |
+| predictionOutcome1 | string | Yes | Prediction's second outcome title. |
+
+This method will set a few arguments back :
+
+| Argument | Type | Value  |
+| :------- | :--- | :----- |
+| predictionId | string | Prediction ID. |
+
+### CancelPrediction
+
+Cancel a prediction and give channel points back to their users. Only works if the latest prediction is currently ACTIVE or LOCKED.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| predictionId | string | Yes | Prediction ID. |
+
+### LockPrediction
+
+Lock a prediction, bypassing the initial prediction duration. A locked prediction is still active, but users cannot participate anymore. Only works if the latest prediction is currently ACTIVE.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| predictionId | string | Yes | Prediction ID. |
+
+### ResolvePrediction
+
+Resolve a prediction and chose the winning outcome. Once resolved, all points will be distributed to all winners. Only works if the latest prediction is currently LOCKED.
+
+| Argument | Type | Required | Value |
+| :------- | :--- | :------- | :---- |
+| predictionId | string | Yes | Prediction ID. |
+| outcomeId | string | Yes | Prediction's winning outcome ID. |
