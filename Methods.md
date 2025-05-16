@@ -756,3 +756,15 @@ Resolve a prediction and chose the winning outcome. Once resolved, all points wi
 | :------- | :--- | :------- | :---- |
 | predictionId | string | Yes | Prediction ID. |
 | outcomeId | string | Yes | Prediction's winning outcome ID. |
+
+## Partners
+
+### EnableMultistream
+
+Allows partners to enable multistreaming. Only works when live.
+This method does not get or set any arguments.
+
+### DisableMultistream
+
+Allows partners to disable multistreaming. Only works when live.
+This method does not get or set any arguments.
