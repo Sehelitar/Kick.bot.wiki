@@ -641,15 +641,15 @@ This method will set a few arguments back :
 | Argument | Type | Value  |
 | :------- | :--- | :----- |
 | redemptionsCount | string | Redemptions count. |
-| redemption<X>Id | string | Redemption ID. |
-| redemption<X>RewardId | string | Linked reward ID. |
-| redemption<X>RewardTitle | string | Linked reward title. |
-| redemption<X>TransactionId | string | Internal transaction ID. (Unused) |
-| redemption<X>UserId | long | User ID that redeemed the reward. |
-| redemption<X>Username | string | Username that redeemed the reward. |
-| redemption<X>UsernameColor | string | Prefered color of user's name. |
-| redemption<X>Status | string | Redemption status. |
-| redemption<X>ChannelId | string | Original channel ID. |
+| redemption\<X\>Id | string | Redemption ID. |
+| redemption\<X\>RewardId | string | Linked reward ID. |
+| redemption\<X\>RewardTitle | string | Linked reward title. |
+| redemption\<X\>TransactionId | string | Internal transaction ID. (Unused) |
+| redemption\<X\>UserId | long | User ID that redeemed the reward. |
+| redemption\<X\>Username | string | Username that redeemed the reward. |
+| redemption\<X\>UsernameColor | string | Prefered color of user's name. |
+| redemption\<X\>Status | string | Redemption status. |
+| redemption\<X\>ChannelId | string | Original channel ID. |
 
 \<X\> must be replaced by a number between 0 and ``redemptionsCount`` excluded.
 
