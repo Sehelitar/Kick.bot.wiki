@@ -29,7 +29,7 @@ Timeout a user from chat.
 | Argument | Type | Required | Value |
 | :------- | :--- | :------- | :---- |
 | user     | string | Yes | User to timeout. |
-| banDuration | int | Yes | Timeout duration. |
+| banDuration | int | Yes | Timeout duration (in minutes). |
 | banReason | string | No | Reason the user where banned for. |
 
 ### UnbanUser
