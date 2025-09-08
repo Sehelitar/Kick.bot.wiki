@@ -693,7 +693,7 @@ This method will set a few arguments back :
 | predictionOutcome\<X\>VoteCount | long | Prediction's outcome vote count. |
 | predictionOutcome\<X\>ReturnRate | double | Prediction's outcome return rate. |
 | predictionWinningOutcomeId | string | Prediction's winning outcome ID. |
-| predictionWinningOutcomeIndex | long | Prediction's winning outcome index. () |
+| predictionWinningOutcomeIndex | long | Prediction's winning outcome index. |
 
 \<X\> will be either 0 or 1 since predictions can only have 2 outcomes for now.
 Winning outcome arguments will be only set if ``predictionState`` is ``RESOLVED``.
