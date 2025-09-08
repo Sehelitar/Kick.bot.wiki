@@ -545,7 +545,7 @@ This method will set a few arguments back :
 
 | Argument | Type | Value  |
 | :------- | :--- | :----- |
-| reward<X> | string | Reward ID. |
+| reward\<X\> | string | Reward ID. |
 
 Use GetReward method to get more informations about a reward.
 
@@ -687,11 +687,11 @@ This method will set a few arguments back :
 | predictionUpdatedAt | DateTime | Last prediction update date. |
 | predictionLockedAt | DateTime | Prediction lock date. |
 | predictionOutcomesCount | long | Number of possible outcomes. |
-| predictionOutcome<X>Id | string | Prediction's outcome ID. |
-| predictionOutcome<X>Title | string | Prediction's outcome title. |
-| predictionOutcome<X>TotalVoteAmount | long | Prediction's outcome total channel points spent. |
-| predictionOutcome<X>VoteCount | long | Prediction's outcome vote count. |
-| predictionOutcome<X>ReturnRate | double | Prediction's outcome return rate. |
+| predictionOutcome\<X\>Id | string | Prediction's outcome ID. |
+| predictionOutcome\<X\>Title | string | Prediction's outcome title. |
+| predictionOutcome\<X\>TotalVoteAmount | long | Prediction's outcome total channel points spent. |
+| predictionOutcome\<X\>VoteCount | long | Prediction's outcome vote count. |
+| predictionOutcome\<X\>ReturnRate | double | Prediction's outcome return rate. |
 | predictionWinningOutcomeId | string | Prediction's winning outcome ID. |
 | predictionWinningOutcomeIndex | long | Prediction's winning outcome index. () |
 
@@ -708,12 +708,12 @@ This method will set a few arguments back :
 | Argument | Type | Value  |
 | :------- | :--- | :----- |
 | predictionsCount | long | Predictions count. |
-| prediction<X>Id | string | Prediction ID. |
-| prediction<X>Title | string | Prediction title. |
-| prediction<X>Duration | long | Duration in seconds of the prediction. |
-| prediction<X>Outcome<Y>Title | string | Prediction's outcome title. |
+| prediction\<X\>Id | string | Prediction ID. |
+| prediction\<X\>Title | string | Prediction title. |
+| prediction\<X\>Duration | long | Duration in seconds of the prediction. |
+| prediction\<X\>Outcome<Y>Title | string | Prediction's outcome title. |
 
-<X> will increment for each prediction, <Y> will increment for each possible outcome.
+\<X\> will increment for each prediction, \<Y\> will increment for each possible outcome.
 
 ### CreatePrediction
 
