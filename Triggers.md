@@ -195,7 +195,7 @@ If **more than 300 messages** were sent in the meantime, the ``msgId`` will be t
 | role | int | No | 0 = Viewer, 1 = VIP, 2 = Mods, 3 = Broadcaster. |
 | color | string | No | Hexadecimal color code. |
 | message | string | No | Message content. |
-| aiModerated | bool | Yes | Indicates if the message was deleted by the automod. |
+| isAiModerated | bool | Yes | Indicates if the message was deleted by the automod. |
 | violatedRules | string | Yes | Comma-separated list of reasons the automod moderated this message. Will be empty if aiModerated is false. |
 
 ### User TO
