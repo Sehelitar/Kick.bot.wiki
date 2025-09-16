@@ -25,6 +25,21 @@ A user followed your channel.
 | isModerator | bool | Yes | Indicates whether the user is a moderator of the channel. |
 | isVip | bool | Yes | Indicates whether the user is a VIP of the channel. |
 
+### Kicks Gifted
+
+A user gifted you some Kicks.
+
+| Argument | Type | Always set | Value |
+| :------- | :--- | :--------- | :---- |
+| amount | integer | Yes | Amount of Kicks gifted. |
+| message | string | Yes | For higher tier kicks gifts, users can attach a message to their gifts. Will be empty if no message was entered. |
+| gift | string | Yes | Name of the gifted item. |
+| giftType | string | Yes | No specific information on that yet. |
+| giftTier | string | Yes | No specific information on that yet. |
+| sender | string | Yes | Gifter's name. |
+| senderId | string | Yes | Gifter's account ID. |
+| senderColor | string | Yes | Gifter's name color. |
+
 ## Chat
 
 ### Chat Message
